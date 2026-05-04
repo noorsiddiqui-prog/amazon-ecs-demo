@@ -1,0 +1,25 @@
+{
+  "name": "node-s3-lambda-upload",
+  "version": "1.0.0",
+  "description": "Node.js image upload API with AWS S3, Docker, and AWS Lambda support",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lambda:local": "node src/test-lambda.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "latest",
+    "@aws-sdk/s3-request-presigner": "latest",
+    "@vendia/serverless-express": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "multer": "latest",
+    "uuid": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
